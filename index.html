@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProjectVault</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+        }
+
+        nav {
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 60px;
+            background: #020617;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #8b5cf6;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .login {
+            border: 1px solid #8b5cf6;
+            padding: 10px 20px;
+            border-radius: 8px;
+        }
+
+        .hero {
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #8b5cf6;
+        }
+
+        .hero p {
+            font-size: 20px;
+            line-height: 1.6;
+            color: #cbd5e1;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .primary {
+            background: #8b5cf6;
+            color: white;
+        }
+
+        .secondary {
+            border: 1px solid #64748b;
+            color: white;
+        }
+
+        .features {
+            padding: 70px 60px;
+            background: #111827;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 35px;
+            margin-bottom: 40px;
+        }
+
+        .feature-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 280px;
+            padding: 30px;
+            background: #1e293b;
+            border-radius: 15px;
+        }
+
+        .card h3 {
+            margin: 15px 0;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            line-height: 1.5;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            background: #020617;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Project <span>Vault</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="browse.html">Explore</a>
+            <a href="#">About</a>
+            <a href="login.html" class="login">Login</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+                Where Failed Projects
+                <span>Find a Second Life.</span>
+            </h1>
+
+            <p>
+                ProjectVault is a platform where abandoned,
+                incomplete and failed projects are preserved,
+                shared and brought back to life by new developers.
+            </p>
+
+            <div class="buttons">
+                <a href="browse.html" class="btn primary">Explore Projects</a>
+                <a href="add-project.html" class="btn secondary">Submit a Project</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="features">
+
+        <h2>Give Projects a Second Chance</h2>
+
+        <div class="feature-container">
+
+            <div class="card">
+                <h3>Store</h3>
+                <p>
+                    Preserve abandoned and incomplete projects
+                    instead of letting them disappear.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🔍 Discover</h3>
+                <p>
+                    Explore projects created by other developers
+                    and learn from their experiences.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🔄 Resurrect</h3>
+                <p>
+                    Pick an abandoned project and continue
+                    developing it with your own ideas.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 ProjectVault | Turning Failed Ideas Into New Possibilities
+    </footer>
+
+</body>
+</html>

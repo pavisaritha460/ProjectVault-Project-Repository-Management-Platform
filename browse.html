@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProjectVault</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            min-height: 100vh;
+        }
+
+        nav {
+            background: #1e293b;
+            padding: 20px 40px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .heading h1 {
+            margin-bottom: 10px;
+        }
+
+        .heading p {
+            color: #94a3b8;
+        }
+
+        #projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .project-card h2 {
+            color: #a78bfa;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #cbd5e1;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+
+        .technology {
+            color: #8b5cf6 !important;
+            font-weight: bold;
+        }
+
+        .reason {
+            color: #fca5a5 !important;
+        }
+
+        .owner {
+            color: #94a3b8 !important;
+            font-size: 14px;
+        }
+
+        .status {
+            display: inline-block;
+            background: #334155;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .empty {
+            text-align: center;
+            color: #94a3b8;
+            grid-column: 1 / -1;
+        }
+        .search-area {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.search-area input,
+.search-area select {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #334155;
+    color: white;
+    outline: none;
+}
+
+.search-area input {
+    flex: 1;
+}
+
+.search-area select {
+    width: 220px;
+}
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h2> ProjectVault</h2>
+
+        <div>
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="add-project.html">Add Project</a>
+
+        </div>
+
+    </nav>
+
+    <div class="container">
+
+        <div class="heading">
+
+            <h1> ProjectVault</h1>
+
+            <p>
+                Discover projects waiting to be brought back to life.
+            </p>
+
+        </div>
+
+        <div class="search-area">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 Search projects..."
+    >
+
+    <select id="technologyFilter">
+
+        <option value="all">
+            All Technologies
+        </option>
+
+    </select>
+    <select id="categoryFilter">
+
+    <option value="all">
+        All Categories
+    </option>
+
+</select>
+
+</div>
+
+
+<div id="projects">
+
+    <p class="empty">
+        Loading projects...
+    </p>
+
+</div>
+
+    </div>
+
+    <script src="js/browse.js"></script>
+
+</body>
+
+</html>

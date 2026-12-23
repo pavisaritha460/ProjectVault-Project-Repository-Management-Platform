@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Projects - ProjectVault</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            min-height: 100vh;
+        }
+
+        nav {
+            background: #1e293b;
+            padding: 20px 40px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #a78bfa;
+            margin-bottom: 20px;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        .card h3 {
+            color: #a78bfa;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            margin-bottom: 10px;
+        }
+
+        .status {
+            display: inline-block;
+            background: #334155;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .empty {
+            color: #94a3b8;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 8px;
+            background: #8b5cf6;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #7c3aed;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h2>🪦 ProjectVault</h2>
+
+        <div>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="browse.html">
+                Explore
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <div class="container">
+
+        <h1>📁 My Projects</h1>
+
+
+        <section>
+
+            <h2>Projects I Added</h2>
+
+            <div
+                id="ownedProjects"
+                class="projects"
+            >
+
+                <p class="empty">
+                    Loading...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section>
+
+            <h2>Projects I Resurrected</h2>
+
+            <div
+                id="resurrectedProjects"
+                class="projects"
+            >
+
+                <p class="empty">
+                    Loading...
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="js/my-projects.js"></script>
+
+</body>
+
+</html>

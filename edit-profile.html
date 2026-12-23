@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Profile - ProjectVault</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            min-height: 100vh;
+        }
+
+        nav {
+            height: 70px;
+            background: #020617;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 60px;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #8b5cf6;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #94a3b8;
+            margin-bottom: 35px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .full {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            padding: 13px;
+            border: 1px solid #475569;
+            border-radius: 8px;
+            background: #0f172a;
+            color: white;
+            outline: none;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #8b5cf6;
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .error {
+            color: #f87171;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        .section-title {
+            margin: 35px 0 20px;
+            color: #8b5cf6;
+            font-size: 20px;
+        }
+
+        .button-area {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        button {
+            padding: 13px 30px;
+            border: none;
+            border-radius: 8px;
+            background: #8b5cf6;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #7c3aed;
+        }
+
+        .back {
+            display: inline-block;
+            margin-left: 10px;
+            padding: 13px 25px;
+            border: 1px solid #64748b;
+            border-radius: 8px;
+            color: white;
+            text-decoration: none;
+        }
+
+        .message {
+            text-align: center;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 700px) {
+
+            nav {
+                padding: 0 20px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .full {
+                grid-column: auto;
+            }
+
+            .card {
+                padding: 25px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            Project <span>Vault</span>
+        </div>
+
+        <div>
+
+            <a href="profile.html">Profile</a>
+
+            <a href="dashboard.html">Dashboard</a>
+
+        </div>
+
+    </nav>
+
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>Edit Profile</h1>
+
+            <p class="subtitle">
+                Update your ProjectVault developer information
+            </p>
+
+
+            <form id="profileForm">
+
+                <div class="form-grid">
+
+
+                    <div class="form-group">
+
+                        <label>Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your full name"
+                        >
+
+                        <span class="error" id="nameError"></span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Email</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                        >
+
+                        <span class="error" id="emailError"></span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="10 digit phone number"
+                            maxlength="10"
+                        >
+
+                        <span class="error" id="phoneError"></span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>College</label>
+
+                        <input
+                            type="text"
+                            id="college"
+                            placeholder="Enter your college"
+                        >
+
+                        <span class="error" id="collegeError"></span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Course</label>
+
+                        <input
+                            type="text"
+                            id="course"
+                            placeholder="Example: B.E CSE"
+                        >
+
+                        <span class="error" id="courseError"></span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Year</label>
+
+                        <select id="year">
+
+                            <option value="">
+                                Select Year
+                            </option>
+
+                            <option value="1st Year">
+                                1st Year
+                            </option>
+
+                            <option value="2nd Year">
+                                2nd Year
+                            </option>
+
+                            <option value="3rd Year">
+                                3rd Year
+                            </option>
+
+                            <option value="4th Year">
+                                4th Year
+                            </option>
+
+                        </select>
+
+                        <span class="error" id="yearError"></span>
+
+                    </div>
+
+
+                    <div class="form-group full">
+
+                        <label>Skills</label>
+
+                        <input
+                            type="text"
+                            id="skills"
+                            placeholder="Example: HTML, CSS, JavaScript, Node.js"
+                        >
+
+                        <span class="error" id="skillsError"></span>
+
+                    </div>
+
+
+                    <div class="form-group full">
+
+                        <label>About Me</label>
+
+                        <textarea
+                            id="bio"
+                            maxlength="500"
+                            placeholder="Tell something about yourself"
+                        ></textarea>
+
+                        <span class="error" id="bioError"></span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>GitHub</label>
+
+                        <input
+                            type="url"
+                            id="github"
+                            placeholder="https://github.com/username"
+                        >
+
+                        <span class="error" id="githubError"></span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>LinkedIn</label>
+
+                        <input
+                            type="url"
+                            id="linkedin"
+                            placeholder="https://www.linkedin.com/in/username"
+                        >
+
+                        <span class="error" id="linkedinError"></span>
+
+                    </div>
+
+
+                </div>
+
+
+                <h2 class="section-title">
+                    Change Password
+                </h2>
+
+
+                <div class="form-grid">
+
+
+                    <div class="form-group">
+
+                        <label>Current Password</label>
+
+                        <input
+                            type="password"
+                            id="currentPassword"
+                            placeholder="Enter current password"
+                        >
+
+                        <span class="error" id="currentPasswordError"></span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>New Password</label>
+
+                        <input
+                            type="password"
+                            id="newPassword"
+                            placeholder="Minimum 8 characters"
+                        >
+
+                        <span class="error" id="newPasswordError"></span>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Confirm New Password</label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm new password"
+                        >
+
+                        <span class="error" id="confirmPasswordError"></span>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="button-area">
+
+                    <button type="submit">
+                        Save Profile
+                    </button>
+
+                    <a
+                        href="profile.html"
+                        class="back"
+                    >
+                        Cancel
+                    </a>
+
+                </div>
+
+
+                <div
+                    id="message"
+                    class="message"
+                ></div>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <script src="js/edit-profile.js"></script>
+
+</body>
+
+</html>
